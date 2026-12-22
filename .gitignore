@@ -1,0 +1,16 @@
+
+# VCS generated files
+simv
+simv.daidir/
+csrc/
+ucli.key
+*.log
+*.vcd
+*.fsdb
+*.vpd
+DVEfiles/
+
+# Other generated files
+*.o
+*.out
+*.key
