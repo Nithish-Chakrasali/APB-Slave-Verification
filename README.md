@@ -172,7 +172,7 @@ The coverage model includes:
 
 **Nithish Chakrasali**
 
-GitHub: [Add your GitHub profile URL here]
+GitHub: https://github.com/Nithish-Chakrasali
 
 ---
 
