@@ -166,16 +166,7 @@ The coverage model includes:
 
 - SystemVerilog
 - Synopsys VCS
-- EDA Playground (for online HDL experimentation, if applicable)
 - Git and GitHub
-
-## Future Improvements
-
-- Improve cross-coverage closure.
-- Add directed corner-case scenarios.
-- Expand protocol assertion checking.
-- Improve regression automation.
-- Add more detailed verification reports.
 
 ## Author
 
